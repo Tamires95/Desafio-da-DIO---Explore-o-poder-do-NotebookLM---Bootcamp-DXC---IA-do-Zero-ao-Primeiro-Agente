@@ -1,0 +1,2 @@
+# Desafio-da-DIO---Explore-o-poder-do-NotebookLM---Bootcamp-DXC---IA-do-Zero-ao-Primeiro-Agente
+Criar um notebook especialista num tema que gostaria de apreneder. O tema escolhido foi ''Bancos de Dados'', onde o notebook foi alimentado por fontes confiáveis em mais de um formato, como vídeos do YouTube, artigos e PDFs. Ele responde com base nelas, mostra de onde tirou cada resposta e ainda gera materiais de estudo a partir das fontes.
